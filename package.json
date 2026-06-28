@@ -1,0 +1,25 @@
+{
+  "name": "tnl-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Throne & Liberty daily/weekly task tracker (Nix Tracker)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && bash scripts/deploy.sh"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tailwindcss-animate": "^1.0.7",
+    "vite": "^6.0.7"
+  }
+}
